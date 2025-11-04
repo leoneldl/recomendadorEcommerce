@@ -1,0 +1,2 @@
+bbdd_ratings.csv filter=lfs diff=lfs merge=lfs -text
+matriz_recomendaciones_long.pkl filter=lfs diff=lfs merge=lfs -text
